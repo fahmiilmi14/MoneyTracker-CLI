@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1,
+    "Type": "income",
+    "Amount": 200000,
+    "Description": "Gaji",
+    "Date": "2026-12-06"
+  },
+  {
+    "Id": 2,
+    "Type": "expense",
+    "Amount": 250000,
+    "Description": "Makan",
+    "Date": "2026-12-06"
+  },
+  {
+    "Id": 3,
+    "Type": "expense",
+    "Amount": 500000,
+    "Description": "Makan",
+    "Date": "2026-12-10"
+  }
+]
